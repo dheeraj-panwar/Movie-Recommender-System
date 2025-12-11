@@ -16,6 +16,6 @@
     <li><strong>API:</strong> OMDb API</li>
   </ul>
 
-  <p><em>Created by Dhruv1159 – Feel free to fork and enhance!</em></p>
+  <p><em>Created by Dheeraj Panwar – Feel free to fork and enhance!</em></p>
 
 
